@@ -7,6 +7,7 @@
 
 
 ## News
+- Aug. 2026: I will be joining **NYU Courant** as a visiting scholar under the supervision of [**Prof. Saining Xie**](https://www.sainingxie.com/).
 - Jun. 2026: SpatialBoost has been accepted to **ECCV 2026**! See you all in Malmö 🇸🇪
 - May 2026: VaLR has been accepted to **ICML 2026**! See you all in Seoul 🇰🇷
 - Mar. 2026: Excited to lead the project "Latent World Models" with NVIDIA!
@@ -23,7 +24,7 @@
 - B.S. in Computer Science & Engineering / Statistics, Korea University (Mar. 2020 - Aug. 2024)
 
 ## I'm currently working on...
-I'm looking for a new position! Feel free to contact me 📞
+I'm actively looking for industry internship opportunities! Feel free to reach out 📞
 
 ## I worked on ...
 - Research Intern of [ALINLAB, KAIST AI](https://alinlab.kaist.ac.kr/index.html) under the supervision of [Professor Jinwoo Shin](https://alinlab.kaist.ac.kr/shin.html) (2023.03 - 2024.08)
