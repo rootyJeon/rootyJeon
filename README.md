@@ -7,6 +7,7 @@
 
 
 ## News
+- Dec. 2026: VPM has been accepted to **ICLR 2027**! See you all in San Francisco 🇺🇸
 - Sep. 2026: LARC has been accepted to **NeurIPS 2026**! See you all in Sydney 🇦🇺
 - Aug. 2026: I will be joining **NYU Courant** as a visiting scholar under the supervision of [**Prof. Saining Xie**](https://www.sainingxie.com/).
 - Jun. 2026: SpatialBoost has been accepted to **ECCV 2026**! See you all in Malmö 🇸🇪
@@ -28,14 +29,14 @@ I'm actively looking for industry internship opportunities! Feel free to reach o
 ## I worked on ...
 - Research Intern of [ALINLAB, KAIST AI](https://alinlab.kaist.ac.kr/index.html) under the supervision of [Professor Jinwoo Shin](https://alinlab.kaist.ac.kr/shin.html) (2023.03 - 2024.08)
 - ML engineer of [ARCREAL Co.](https://arcreal.com/) (2023.01. - 2024.01)
-- Founder and Lead of [Google Developer Student Clubs, Korea Univeristy](https://developers.google.com/community/gdsc) (2022.08 - 2023.07)
+- Founder and Lead of [Google Developer Groups on Campus, Korea Univeristy](https://developers.google.com/community/gdsc) (2022.08 - 2023.07)
 - Research Intern of [MLVLAB, Korea University CSE](https://www.hyunwoojkim.com/) under the supervision of [Professor Hyunwoo J. Kim](https://www.hyunwoojkim.com/people) (2022.07 - 2022.12)
 - Fullstack Developer of [M-Monstar](https://www.mmonstar.co.kr/) (2021.07 - 2021.08)
   
 ## I'm interested in ... 
-- **Multi-modal Representation** (<em>e.g.</em>, VLM)
-- Robot Learning (<em>e.g.</em>, VLA)
-- High-dimensional Vision
+- Multi-modal Learning
+- Robot Learning
+- Agentic Systems
 
 But not limited to.
 
